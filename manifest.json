@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Facebook Reels Scraper",
+  "version": "1.1",
+  "description": "收集当前 Facebook 页面上的 Reels 链接，并支持自动滚动加载。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage" 
+  ],
+  "host_permissions": [
+    "https://www.facebook.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "images/icon16.png",
+      "48": "images/icon48.png",
+      "128": "images/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  }
+}
